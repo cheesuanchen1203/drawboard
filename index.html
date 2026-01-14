@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电子黑板 - 画图工具</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎨 电子黑板</h1>
+            <div class="toolbar">
+                <div class="tool-group">
+                    <label for="colorPicker">颜色：</label>
+                    <input type="color" id="colorPicker" value="#ffffff">
+                </div>
+                <div class="tool-group">
+                    <label for="brushSize">画笔大小：</label>
+                    <input type="range" id="brushSize" min="1" max="50" value="5">
+                    <span id="brushSizeValue">5px</span>
+                </div>
+                <button id="clearBtn" class="btn btn-danger">清除画布</button>
+                <button id="eraserBtn" class="btn btn-secondary">橡皮擦</button>
+                <button id="exportBtn" class="btn btn-primary">导出图片</button>
+            </div>
+        </header>
+        
+        <div class="canvas-container">
+            <canvas id="drawingCanvas"></canvas>
+            <div class="canvas-overlay">
+                <div class="chalk-effect"></div>
+            </div>
+        </div>
+        
+        <div class="info">
+            <p>💡 提示：在画布上拖动鼠标即可开始绘画</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
